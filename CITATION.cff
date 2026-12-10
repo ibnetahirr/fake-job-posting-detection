@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Fake job posting detection: a corrected evaluation with baselines and transformers"
+authors:
+  - family-names: Tahir
+    given-names: Muhammad Dawood
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+date-released: 2026-12-10
+license: MIT
+repository-code: "https://github.com/ibnetahirr/fake-job-posting-detection"
+references:
+  - type: article
+    title: "Advanced Fake Job Posting Detection Using Generative AI, Deep Learning, and Large-Scale Natural Language Processing"
+    authors:
+      - family-names: Tahir
+        given-names: Muhammad Dawood
+    year: 2026
+    doi: "10.54660/IJAIET.2026.7.2.90-99"

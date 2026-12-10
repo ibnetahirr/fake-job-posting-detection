@@ -1,0 +1,8 @@
+# Tested target: Google Colab (Python 3.11+, T4 GPU)
+kagglehub
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+torch>=2.2
+transformers>=4.41
+accelerate>=0.30
